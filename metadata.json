@@ -1,0 +1,6 @@
+{
+  "name": "Smartphone Repair Diagnostic Master-Book",
+  "description": "Interactive Diagnostic Master-Book & Field Guide for smartphone repair technicians featuring interactive troubleshooting, PCB schematics guide, multimeter simulator, and model fault database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
